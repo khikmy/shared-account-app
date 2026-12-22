@@ -298,7 +298,7 @@ export default function BudgetTab({ month }: { month: string }) {
           className="fixed inset-0 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4 z-50"
           onClick={() => setChartCategory(null)}
         >
-          <div className="card w-full max-w-sm max-h-[90vh] overflow-y-auto" onClick={(e) => e.stopPropagation()}>
+          <div className="card w-full max-w-2xl max-h-[90vh] overflow-y-auto" onClick={(e) => e.stopPropagation()}>
             <h3 className="font-bold">{chartCategory}の実績の推移</h3>
             <MedianTrendChart month={month} category={chartCategory} />
             <button className="btn-outline w-full mt-3" onClick={() => setChartCategory(null)}>

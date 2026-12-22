@@ -136,7 +136,7 @@ export default function LineChart({
         <ResponsiveContainer width="100%" height="100%">
           <RechartsLineChart data={data} margin={{ top: 24, right: hasRight ? 4 : 16, bottom: 0, left: 0 }}>
             <CartesianGrid vertical={false} stroke="#94a3b8" strokeOpacity={0.2} />
-            <XAxis dataKey="month" tickFormatter={formatMonth} tick={AXIS_TICK} stroke="#94a3b8" strokeOpacity={0.3} interval={0} />
+            <XAxis dataKey="month" tickFormatter={formatMonth} tick={AXIS_TICK} stroke="#94a3b8" strokeOpacity={0.3} interval="preserveStartEnd" minTickGap={6} />
             <YAxis yAxisId="left" orientation="left" tickFormatter={formatTick} tick={AXIS_TICK} stroke="#94a3b8" strokeOpacity={0.3} width={64} domain={left.domain} ticks={left.ticks} />
             {hasRight && (
               <YAxis yAxisId="right" orientation="right" tickFormatter={formatTick} tick={AXIS_TICK} stroke="#94a3b8" strokeOpacity={0.3} width={64} domain={scaleOf('right').domain} ticks={scaleOf('right').ticks} />
